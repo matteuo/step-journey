@@ -2,15 +2,21 @@
 
 ## Supported Versions
 
-We release patches for security vulnerabilities. Which versions are eligible for receiving such patches depends on the CVSS v3.0 Rating:
+Security fixes are released for the latest major version only.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.0.0   | :white_check_mark: |
+| Version | Angular    | Supported          |
+| ------- | ---------- | ------------------ |
+| 2.0.x   | 21.x, 22.x | :white_check_mark: |
+| < 2.0   | 19.x       | :x:                |
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please report it to us through our private security email: [contact@matteuo.dev](mailto:contact@matteuo.dev).
+Please do not report security vulnerabilities through public GitHub issues.
+
+Report them privately in one of these ways:
+
+- **GitHub (preferred):** open the [Security tab](https://github.com/matteuo/step-journey/security) and click **Report a vulnerability**.
+- **Email:** [contact@matteuo.dev](mailto:contact@matteuo.dev).
 
 Please include as much information as possible to help us resolve the issue quickly, including:
 
