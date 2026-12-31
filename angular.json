@@ -6,20 +6,21 @@
     "step-journey": {
       "projectType": "library",
       "root": "projects/step-journey",
-      "sourceRoot": "projects/step-journey/src",
+      "sourceRoot": "projects/step-journey",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/step-journey/ng-package.json"
+            "tsConfig": "projects/step-journey/tsconfig.lib.json",
+            "outputPath": "dist/step-journey"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/step-journey/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/step-journey/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

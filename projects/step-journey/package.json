@@ -2,14 +2,14 @@
   "name": "step-journey",
   "version": "3.0.0",
   "description": "A customizable Angular library for visualizing step-by-step journeys.",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "author": "matteuo",
   "license": "MIT",
   "peerDependencies": {
     "@angular/common": "^22.0.0",
     "@angular/core": "^22.0.0"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   },
   "sideEffects": false,
   "repository": {
