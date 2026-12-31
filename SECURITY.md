@@ -6,8 +6,8 @@ Security fixes are released for the latest major version only.
 
 | Version | Angular    | Supported          |
 | ------- | ---------- | ------------------ |
-| 2.0.x   | 21.x, 22.x | :white_check_mark: |
-| < 2.0   | 19.x       | :x:                |
+| 3.0.x   | 22.x       | :white_check_mark: |
+| < 3.0   | 19.x–22.x  | :x:                |
 
 ## Reporting a Vulnerability
 

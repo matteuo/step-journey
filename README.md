@@ -48,10 +48,13 @@ npm install step-journey
 
 | step-journey | Angular        |
 |--------------|----------------|
+| 3.x          | 22.x           |
 | 2.x          | 21.x, 22.x     |
 | 1.0.16       | 19.x           |
 
 ## Development
+
+Requires Node.js 22.22.3 or later (`nvm use` picks the version from `.nvmrc`).
 
 1. Clone the repository and navigate to the project root.
 2. Install dependencies:
