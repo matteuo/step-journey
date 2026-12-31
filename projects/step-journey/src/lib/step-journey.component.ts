@@ -1,9 +1,10 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { Step, ColorConfig } from './step-journey.types';
 
 @Component({
   selector: 'lib-step-journey',
   template: `<lib-progress-steps [steps]="steps" [colorConfig]="colorConfig" [dividerWidth]="dividerWidth" [maxWidth]="maxWidth" [fontSize]="fontSize"></lib-progress-steps>`,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class StepJourneyComponent {
